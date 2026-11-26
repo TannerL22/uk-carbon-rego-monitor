@@ -1,15 +1,11 @@
 {
   "basis": "EEX EU ETS1 primary auctions (official)",
-  "latest_auction_date": "2026-11-25",
-  "latest_cover_ratio": 1.71,
+  "latest_auction_date": "2026-11-26",
+  "latest_cover_ratio": 1.48,
   "trailing_cover_ratio": 1.57,
   "demand_signal": "Latest EUA auction demand: neutral",
-  "volume_signal": "Auction supply below recent average",
+  "volume_signal": "Auction supply above recent average",
   "series": [
-    {
-      "date": "2026-08-25",
-      "auction_volume": 2246500
-    },
     {
       "date": "2026-08-27",
       "auction_volume": 2246500
@@ -245,23 +241,23 @@
     {
       "date": "2026-11-25",
       "auction_volume": 1945000
+    },
+    {
+      "date": "2026-11-26",
+      "auction_volume": 3488500
     }
   ],
   "eua": {
     "available": true,
-    "latest_auction_date": "2026-11-25",
-    "latest_volume": 1945000,
-    "latest_cover_ratio": 1.71,
+    "latest_auction_date": "2026-11-26",
+    "latest_volume": 3488500,
+    "latest_cover_ratio": 1.48,
     "trailing_cover_ratio": 1.57,
     "demand_signal": "Latest EUA auction demand: neutral",
-    "volume_signal": "Auction supply below recent average",
+    "volume_signal": "Auction supply above recent average",
     "input_file": "eua_auction_results.csv",
     "source": "EEX EUA Primary Market Auction Report",
     "series": [
-      {
-        "date": "2026-08-25",
-        "auction_volume": 2246500
-      },
       {
         "date": "2026-08-27",
         "auction_volume": 2246500
@@ -497,6 +493,10 @@
       {
         "date": "2026-11-25",
         "auction_volume": 1945000
+      },
+      {
+        "date": "2026-11-26",
+        "auction_volume": 3488500
       }
     ]
   },
