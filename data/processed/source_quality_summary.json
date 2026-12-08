@@ -17,7 +17,7 @@
       "control_id": "SC-010",
       "severity": "High",
       "field": "fetch",
-      "issue": "Public-source fetch failed during the latest build; the previous extract was retained. EcbFetchError: ECB data API request failed for https://data-api.ecb.europa.eu/service/data/EXR/M.GBP.EUR.SP00.A?format=csvdata&startPeriod=2023-01: HTTP Error 503: Service Temporarily Unavailable",
+      "issue": "Public-source fetch failed during the latest build; the previous extract was retained. EcbFetchError: ECB data API request failed for https://data-api.ecb.europa.eu/service/data/EXR/M.GBP.EUR.SP00.A?format=csvdata&startPeriod=2023-01: The read operation timed out",
       "suggested_action": "Check the GitHub Actions refresh log and fix the fetch script before relying on this source's freshness."
     }
   ],
