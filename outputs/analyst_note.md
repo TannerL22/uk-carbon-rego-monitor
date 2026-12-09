@@ -14,7 +14,7 @@ The latest monthly comparison (2026-10) shows UKA at GBP 63.94 and EUA at EUR 85
 
 ## 3. GB Power Fundamentals
 
-The power-system module fetches recent data from the NESO Carbon Intensity API during the Python build. The dashboard compares the latest fetched carbon intensity of 203.0 g/kWh with a recent average of 226.2 g/kWh, and shows gas share, wind and solar share, and the latest generation mix alongside the carbon-intensity trend.
+The power-system module fetches recent data from the NESO Carbon Intensity API during the Python build. The dashboard compares the latest fetched carbon intensity of 190.0 g/kWh with a recent average of 223.1 g/kWh, and shows gas share, wind and solar share, and the latest generation mix alongside the carbon-intensity trend.
 
 This matters because carbon-market commentary should be connected to physical system conditions. A higher-carbon generation mix may change the emissions context customers see, even though it is not the same thing as contractual renewable supply. Contractual renewable claims still depend on certificate ownership, eligibility, allocation, retirement, and disclosure evidence.
 
@@ -46,4 +46,4 @@ The carbon-cost layer adds a market-cost lens without changing claim status. Usi
 
 The carbon data are official public monthly averages and auction results, not licensed live UKA/EUA market data. The UKA leg is a futures monthly average and the EUA leg is an auction-clearing monthly average, so the spread compares related but not identical instruments. The spread uses monthly average ECB reference rates rather than traded FX and should not be read as a live traded spread. UKA auction results are curated manually from ICE Report Centre; the UKA auction CSV is currently empty, and it is never used for UKA price or spread signals.
 
-The power data are fetched from the NESO Carbon Intensity API at build time, served as static dashboard output, and may be revised by the source. The REGO ledger and contracts are representative demo operating data because certificate-level supplier allocations and customer contract mappings are not public datasets. Source controls currently report 1 warnings across 10 registered sources. Assumed replacement prices are illustrative. The monitor is not trading advice, legal advice, or compliance sign-off.
+The power data are fetched from the NESO Carbon Intensity API at build time, served as static dashboard output, and may be revised by the source. The REGO ledger and contracts are representative demo operating data because certificate-level supplier allocations and customer contract mappings are not public datasets. Source controls currently report 0 warnings across 10 registered sources. Assumed replacement prices are illustrative. The monitor is not trading advice, legal advice, or compliance sign-off.

@@ -1,12 +1,5 @@
 {
-  "started_at": "2026-12-08T19:14:55Z",
+  "started_at": "2026-12-09T21:56:57Z",
   "completed": true,
-  "failed_steps": [
-    {
-      "step": "fetch_ecb_fx.py",
-      "source_id": "SRC-011",
-      "dataset": "ECB EUR/GBP reference rates",
-      "error": "EcbFetchError: ECB data API request failed for https://data-api.ecb.europa.eu/service/data/EXR/M.GBP.EUR.SP00.A?format=csvdata&startPeriod=2023-01: The read operation timed out"
-    }
-  ]
+  "failed_steps": []
 }
