@@ -1,15 +1,15 @@
 {
   "price_basis": "monthly",
-  "latest_price_month": "2026-10",
-  "sample_period_start": "2024-11",
-  "sample_period_end": "2026-10",
-  "sample_period_label": "Carbon market comparison period: 2024-11 to 2026-10 (monthly averages)",
-  "latest_uka_price_gbp": 63.94,
-  "latest_eua_price_eur": 85.96,
-  "latest_eua_price_gbp": 72.45,
-  "latest_spread_gbp": -8.51,
-  "trailing_average_spread_gbp": -11.92,
-  "spread_z_score": 1.4,
+  "latest_price_month": "2026-11",
+  "sample_period_start": "2024-12",
+  "sample_period_end": "2026-11",
+  "sample_period_label": "Carbon market comparison period: 2024-12 to 2026-11 (monthly averages)",
+  "latest_uka_price_gbp": 63.52,
+  "latest_eua_price_eur": 86.41,
+  "latest_eua_price_gbp": 72.18,
+  "latest_spread_gbp": -8.66,
+  "trailing_average_spread_gbp": -10.61,
+  "spread_z_score": 1.28,
   "spread_regime": "UKA discount narrower than recent average",
   "fx_assumption": {
     "currency_pair": "EURGBP",
@@ -22,37 +22,29 @@
   },
   "fx": {
     "basis": "ECB monthly average EUR/GBP reference rate",
-    "latest_rate": 0.8428,
-    "latest_rate_month": "2026-10",
+    "latest_rate": 0.8353,
+    "latest_rate_month": "2026-11",
     "latest_rate_basis": "ECB monthly average",
     "fallback_months": [],
     "static_fallback_rate": 0.86
   },
-  "currency_note": "EUA EUR auction prices are converted to GBP using the ECB monthly average EUR/GBP reference rate for each month (0.8428 for 2026-10). The resulting UKA-EUA spread is shown in GBP and is a transparent monthly context indicator, not a live traded spread.",
+  "currency_note": "EUA EUR auction prices are converted to GBP using the ECB monthly average EUR/GBP reference rate for each month (0.8353 for 2026-11). The resulting UKA-EUA spread is shown in GBP and is a transparent monthly context indicator, not a live traded spread.",
   "basis_note": "UKA = official GOV.UK UK ETS CCM monthly average futures price. EUA = volume-weighted monthly average of official EEX EU ETS1 primary auction clearing prices. Months are compared only when both are published.",
   "uka_ccm_context": {
     "available": true,
-    "latest_month": "2026-10",
-    "latest_assessment_month": "2026-11",
-    "latest_monthly_average_price_gbp": 63.94,
-    "latest_trigger_price_gbp": 141.21,
+    "latest_month": "2026-11",
+    "latest_assessment_month": "2026-12",
+    "latest_monthly_average_price_gbp": 63.52,
+    "latest_trigger_price_gbp": 142.68,
     "latest_ccm_triggered": "No*",
-    "next_assessment_month": "2026-12",
-    "next_trigger_price_gbp": 142.68,
+    "next_assessment_month": "2027-01",
+    "next_trigger_price_gbp": 143.9,
     "monitoring_window_months": 6,
     "source_url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets/cost-containment-mechanism-ccm-trigger-prices-and-average-monthly-prices-full-table",
-    "downloaded_at": "2026-12-09T21:57Z",
-    "published_at": "2026-11-20",
+    "downloaded_at": "2026-12-10T23:42Z",
+    "published_at": "2026-12-10",
     "note": "Official GOV.UK UK ETS CCM monthly average futures price. latest_month is the calendar month the average covers (the CCM row for the following assessment month); not an auction clearing price and not a live trading feed.",
     "series": [
-      {
-        "month": "2025-05",
-        "assessment_month": "2025-06",
-        "monthly_average_price_gbp": 51.34,
-        "trigger_price_gbp": 146.72,
-        "ccm_triggered": "No",
-        "monitoring_window_months": 6
-      },
       {
         "month": "2025-06",
         "assessment_month": "2025-07",
@@ -188,21 +180,19 @@
         "trigger_price_gbp": 141.21,
         "ccm_triggered": "No*",
         "monitoring_window_months": 6
+      },
+      {
+        "month": "2026-11",
+        "assessment_month": "2026-12",
+        "monthly_average_price_gbp": 63.52,
+        "trigger_price_gbp": 142.68,
+        "ccm_triggered": "No*",
+        "monitoring_window_months": 6
       }
     ]
   },
   "limitation": "Carbon market data uses official public monthly averages and auction results rather than licensed live UKA/EUA price feeds; the futures-average and auction-average legs are not identical instruments.",
   "series": [
-    {
-      "date": "2024-11",
-      "uka_price_gbp": 37.67,
-      "eua_price_eur": 67.04,
-      "eua_price_gbp": 55.9,
-      "spread_gbp": -18.23,
-      "eua_auction_count": 20,
-      "eur_gbp": 0.8338,
-      "trailing_average_spread_gbp": -15.57
-    },
     {
       "date": "2024-12",
       "uka_price_gbp": 35.84,
@@ -432,6 +422,16 @@
       "eua_auction_count": 21,
       "eur_gbp": 0.8428,
       "trailing_average_spread_gbp": -11.92
+    },
+    {
+      "date": "2026-11",
+      "uka_price_gbp": 63.52,
+      "eua_price_eur": 86.41,
+      "eua_price_gbp": 72.18,
+      "spread_gbp": -8.66,
+      "eua_auction_count": 18,
+      "eur_gbp": 0.8353,
+      "trailing_average_spread_gbp": -10.61
     }
   ]
 }

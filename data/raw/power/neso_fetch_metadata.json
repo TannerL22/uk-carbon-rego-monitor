@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-09T21:57Z",
-  "from": "2026-12-02T20:30Z",
-  "to": "2026-12-09T20:30Z",
-  "intensity_url": "https://api.carbonintensity.org.uk/intensity/2026-12-02T21:00Z/2026-12-09T21:00Z",
-  "generation_url": "https://api.carbonintensity.org.uk/generation/2026-12-02T21:00Z/2026-12-09T21:00Z",
+  "fetched_at": "2026-12-10T23:42Z",
+  "from": "2026-12-03T22:30Z",
+  "to": "2026-12-10T22:30Z",
+  "intensity_url": "https://api.carbonintensity.org.uk/intensity/2026-12-03T23:00Z/2026-12-10T23:00Z",
+  "generation_url": "https://api.carbonintensity.org.uk/generation/2026-12-03T23:00Z/2026-12-10T23:00Z",
   "record_count": "337"
 }
