@@ -1,426 +1,26 @@
 {
-  "latest_datetime": "2026-12-10",
-  "latest_timestamp": "2026-12-10T22:30Z",
+  "latest_datetime": "2026-12-11",
+  "latest_timestamp": "2026-12-11T23:30Z",
   "recent_window_days": 7.0,
-  "latest_carbon_intensity_gco2_kwh": 89.0,
-  "average_recent_carbon_intensity_gco2_kwh": 201.6,
-  "carbon_signal": "Carbon intensity below recent average",
-  "gas_share": 13.5,
-  "wind_solar_share": 46.4,
-  "renewables_share": 47.7,
-  "low_carbon_share": 69.3,
-  "main_driver": "mixed generation effects",
+  "latest_carbon_intensity_gco2_kwh": 227.0,
+  "average_recent_carbon_intensity_gco2_kwh": 190.9,
+  "carbon_signal": "Carbon intensity above recent average",
+  "gas_share": 49.9,
+  "wind_solar_share": 12.7,
+  "renewables_share": 12.7,
+  "low_carbon_share": 35.6,
+  "main_driver": "higher gas share",
   "source": {
     "name": "NESO Carbon Intensity API",
-    "fetched_at": "2026-12-10T23:42Z",
-    "data_period_start": "2026-12-03T22:30Z",
-    "data_period_end": "2026-12-10T22:30Z",
-    "intensity_url": "https://api.carbonintensity.org.uk/intensity/2026-12-03T23:00Z/2026-12-10T23:00Z",
-    "generation_url": "https://api.carbonintensity.org.uk/generation/2026-12-03T23:00Z/2026-12-10T23:00Z",
+    "fetched_at": "2026-12-12T00:04Z",
+    "data_period_start": "2026-12-04T23:30Z",
+    "data_period_end": "2026-12-11T23:30Z",
+    "intensity_url": "https://api.carbonintensity.org.uk/intensity/2026-12-05T00:00Z/2026-12-12T00:00Z",
+    "generation_url": "https://api.carbonintensity.org.uk/generation/2026-12-05T00:00Z/2026-12-12T00:00Z",
     "record_count": "337"
   },
   "commentary": "Carbon intensity reflects the physical emissions profile of the GB power system; contractual renewable supply depends on certificate ownership and disclosure rules.",
   "series": [
-    {
-      "date": "2026-12-03T22:30Z",
-      "carbon_intensity_gco2_kwh": 243.0,
-      "gas_share": 58.4,
-      "wind_share": 15.1,
-      "solar_share": 0.0,
-      "renewables_share": 16.1
-    },
-    {
-      "date": "2026-12-03T23:00Z",
-      "carbon_intensity_gco2_kwh": 245.0,
-      "gas_share": 58.7,
-      "wind_share": 15.1,
-      "solar_share": 0.0,
-      "renewables_share": 16.2
-    },
-    {
-      "date": "2026-12-03T23:30Z",
-      "carbon_intensity_gco2_kwh": 248.0,
-      "gas_share": 59.9,
-      "wind_share": 14.6,
-      "solar_share": 0.0,
-      "renewables_share": 15.6
-    },
-    {
-      "date": "2026-12-04T00:00Z",
-      "carbon_intensity_gco2_kwh": 251.0,
-      "gas_share": 60.3,
-      "wind_share": 14.3,
-      "solar_share": 0.0,
-      "renewables_share": 15.3
-    },
-    {
-      "date": "2026-12-04T00:30Z",
-      "carbon_intensity_gco2_kwh": 246.0,
-      "gas_share": 59.7,
-      "wind_share": 14.8,
-      "solar_share": 0.0,
-      "renewables_share": 15.9
-    },
-    {
-      "date": "2026-12-04T01:00Z",
-      "carbon_intensity_gco2_kwh": 247.0,
-      "gas_share": 59.6,
-      "wind_share": 14.7,
-      "solar_share": 0.0,
-      "renewables_share": 15.7
-    },
-    {
-      "date": "2026-12-04T01:30Z",
-      "carbon_intensity_gco2_kwh": 253.0,
-      "gas_share": 61.2,
-      "wind_share": 13.6,
-      "solar_share": 0.0,
-      "renewables_share": 14.5
-    },
-    {
-      "date": "2026-12-04T02:00Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 62.0,
-      "wind_share": 13.3,
-      "solar_share": 0.0,
-      "renewables_share": 14.2
-    },
-    {
-      "date": "2026-12-04T02:30Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 62.0,
-      "wind_share": 13.4,
-      "solar_share": 0.0,
-      "renewables_share": 14.3
-    },
-    {
-      "date": "2026-12-04T03:00Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 61.6,
-      "wind_share": 13.5,
-      "solar_share": 0.0,
-      "renewables_share": 14.4
-    },
-    {
-      "date": "2026-12-04T03:30Z",
-      "carbon_intensity_gco2_kwh": 256.0,
-      "gas_share": 61.9,
-      "wind_share": 13.2,
-      "solar_share": 0.0,
-      "renewables_share": 14.1
-    },
-    {
-      "date": "2026-12-04T04:00Z",
-      "carbon_intensity_gco2_kwh": 258.0,
-      "gas_share": 62.3,
-      "wind_share": 12.5,
-      "solar_share": 0.0,
-      "renewables_share": 13.4
-    },
-    {
-      "date": "2026-12-04T04:30Z",
-      "carbon_intensity_gco2_kwh": 260.0,
-      "gas_share": 62.6,
-      "wind_share": 12.3,
-      "solar_share": 0.0,
-      "renewables_share": 13.3
-    },
-    {
-      "date": "2026-12-04T05:00Z",
-      "carbon_intensity_gco2_kwh": 259.0,
-      "gas_share": 62.0,
-      "wind_share": 12.5,
-      "solar_share": 0.0,
-      "renewables_share": 13.5
-    },
-    {
-      "date": "2026-12-04T05:30Z",
-      "carbon_intensity_gco2_kwh": 258.0,
-      "gas_share": 61.3,
-      "wind_share": 12.4,
-      "solar_share": 0.0,
-      "renewables_share": 14.1
-    },
-    {
-      "date": "2026-12-04T06:00Z",
-      "carbon_intensity_gco2_kwh": 261.0,
-      "gas_share": 61.3,
-      "wind_share": 11.9,
-      "solar_share": 0.0,
-      "renewables_share": 13.7
-    },
-    {
-      "date": "2026-12-04T06:30Z",
-      "carbon_intensity_gco2_kwh": 261.0,
-      "gas_share": 60.7,
-      "wind_share": 11.6,
-      "solar_share": 0.0,
-      "renewables_share": 14.6
-    },
-    {
-      "date": "2026-12-04T07:00Z",
-      "carbon_intensity_gco2_kwh": 261.0,
-      "gas_share": 60.5,
-      "wind_share": 11.6,
-      "solar_share": 0.0,
-      "renewables_share": 15.2
-    },
-    {
-      "date": "2026-12-04T07:30Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 58.7,
-      "wind_share": 11.5,
-      "solar_share": 0.1,
-      "renewables_share": 15.3
-    },
-    {
-      "date": "2026-12-04T08:00Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 58.1,
-      "wind_share": 11.5,
-      "solar_share": 0.4,
-      "renewables_share": 15.2
-    },
-    {
-      "date": "2026-12-04T08:30Z",
-      "carbon_intensity_gco2_kwh": 256.0,
-      "gas_share": 58.2,
-      "wind_share": 11.9,
-      "solar_share": 0.7,
-      "renewables_share": 15.3
-    },
-    {
-      "date": "2026-12-04T09:00Z",
-      "carbon_intensity_gco2_kwh": 255.0,
-      "gas_share": 57.8,
-      "wind_share": 12.1,
-      "solar_share": 1.4,
-      "renewables_share": 15.5
-    },
-    {
-      "date": "2026-12-04T09:30Z",
-      "carbon_intensity_gco2_kwh": 253.0,
-      "gas_share": 58.0,
-      "wind_share": 12.4,
-      "solar_share": 2.3,
-      "renewables_share": 16.2
-    },
-    {
-      "date": "2026-12-04T10:00Z",
-      "carbon_intensity_gco2_kwh": 248.0,
-      "gas_share": 57.2,
-      "wind_share": 12.1,
-      "solar_share": 3.9,
-      "renewables_share": 17.8
-    },
-    {
-      "date": "2026-12-04T10:30Z",
-      "carbon_intensity_gco2_kwh": 248.0,
-      "gas_share": 56.4,
-      "wind_share": 12.2,
-      "solar_share": 4.7,
-      "renewables_share": 18.2
-    },
-    {
-      "date": "2026-12-04T11:00Z",
-      "carbon_intensity_gco2_kwh": 240.0,
-      "gas_share": 54.9,
-      "wind_share": 12.2,
-      "solar_share": 5.3,
-      "renewables_share": 19.1
-    },
-    {
-      "date": "2026-12-04T11:30Z",
-      "carbon_intensity_gco2_kwh": 236.0,
-      "gas_share": 52.9,
-      "wind_share": 12.2,
-      "solar_share": 5.6,
-      "renewables_share": 19.4
-    },
-    {
-      "date": "2026-12-04T12:00Z",
-      "carbon_intensity_gco2_kwh": 231.0,
-      "gas_share": 52.4,
-      "wind_share": 12.6,
-      "solar_share": 6.0,
-      "renewables_share": 20.8
-    },
-    {
-      "date": "2026-12-04T12:30Z",
-      "carbon_intensity_gco2_kwh": 233.0,
-      "gas_share": 52.5,
-      "wind_share": 12.2,
-      "solar_share": 5.7,
-      "renewables_share": 21.3
-    },
-    {
-      "date": "2026-12-04T13:00Z",
-      "carbon_intensity_gco2_kwh": 232.0,
-      "gas_share": 52.6,
-      "wind_share": 12.1,
-      "solar_share": 5.3,
-      "renewables_share": 21.5
-    },
-    {
-      "date": "2026-12-04T13:30Z",
-      "carbon_intensity_gco2_kwh": 239.0,
-      "gas_share": 53.6,
-      "wind_share": 12.2,
-      "solar_share": 4.3,
-      "renewables_share": 20.9
-    },
-    {
-      "date": "2026-12-04T14:00Z",
-      "carbon_intensity_gco2_kwh": 239.0,
-      "gas_share": 54.0,
-      "wind_share": 12.6,
-      "solar_share": 3.2,
-      "renewables_share": 20.5
-    },
-    {
-      "date": "2026-12-04T14:30Z",
-      "carbon_intensity_gco2_kwh": 239.0,
-      "gas_share": 53.7,
-      "wind_share": 13.2,
-      "solar_share": 1.8,
-      "renewables_share": 19.9
-    },
-    {
-      "date": "2026-12-04T15:00Z",
-      "carbon_intensity_gco2_kwh": 238.0,
-      "gas_share": 53.7,
-      "wind_share": 13.9,
-      "solar_share": 0.9,
-      "renewables_share": 19.9
-    },
-    {
-      "date": "2026-12-04T15:30Z",
-      "carbon_intensity_gco2_kwh": 240.0,
-      "gas_share": 52.7,
-      "wind_share": 14.2,
-      "solar_share": 0.5,
-      "renewables_share": 20.1
-    },
-    {
-      "date": "2026-12-04T16:00Z",
-      "carbon_intensity_gco2_kwh": 240.0,
-      "gas_share": 52.4,
-      "wind_share": 14.4,
-      "solar_share": 0.0,
-      "renewables_share": 19.9
-    },
-    {
-      "date": "2026-12-04T16:30Z",
-      "carbon_intensity_gco2_kwh": 240.0,
-      "gas_share": 51.8,
-      "wind_share": 14.3,
-      "solar_share": 0.0,
-      "renewables_share": 19.9
-    },
-    {
-      "date": "2026-12-04T17:00Z",
-      "carbon_intensity_gco2_kwh": 238.0,
-      "gas_share": 51.5,
-      "wind_share": 14.9,
-      "solar_share": 0.0,
-      "renewables_share": 20.1
-    },
-    {
-      "date": "2026-12-04T17:30Z",
-      "carbon_intensity_gco2_kwh": 236.0,
-      "gas_share": 50.9,
-      "wind_share": 15.8,
-      "solar_share": 0.0,
-      "renewables_share": 20.9
-    },
-    {
-      "date": "2026-12-04T18:00Z",
-      "carbon_intensity_gco2_kwh": 231.0,
-      "gas_share": 50.5,
-      "wind_share": 16.9,
-      "solar_share": 0.0,
-      "renewables_share": 21.9
-    },
-    {
-      "date": "2026-12-04T18:30Z",
-      "carbon_intensity_gco2_kwh": 232.0,
-      "gas_share": 51.3,
-      "wind_share": 18.8,
-      "solar_share": 0.0,
-      "renewables_share": 21.1
-    },
-    {
-      "date": "2026-12-04T19:00Z",
-      "carbon_intensity_gco2_kwh": 225.0,
-      "gas_share": 50.5,
-      "wind_share": 20.6,
-      "solar_share": 0.0,
-      "renewables_share": 22.5
-    },
-    {
-      "date": "2026-12-04T19:30Z",
-      "carbon_intensity_gco2_kwh": 218.0,
-      "gas_share": 48.9,
-      "wind_share": 21.5,
-      "solar_share": 0.0,
-      "renewables_share": 23.3
-    },
-    {
-      "date": "2026-12-04T20:00Z",
-      "carbon_intensity_gco2_kwh": 216.0,
-      "gas_share": 49.2,
-      "wind_share": 22.1,
-      "solar_share": 0.0,
-      "renewables_share": 23.5
-    },
-    {
-      "date": "2026-12-04T20:30Z",
-      "carbon_intensity_gco2_kwh": 214.0,
-      "gas_share": 48.0,
-      "wind_share": 22.9,
-      "solar_share": 0.0,
-      "renewables_share": 24.5
-    },
-    {
-      "date": "2026-12-04T21:00Z",
-      "carbon_intensity_gco2_kwh": 209.0,
-      "gas_share": 48.6,
-      "wind_share": 24.9,
-      "solar_share": 0.0,
-      "renewables_share": 26.0
-    },
-    {
-      "date": "2026-12-04T21:30Z",
-      "carbon_intensity_gco2_kwh": 206.0,
-      "gas_share": 48.7,
-      "wind_share": 26.4,
-      "solar_share": 0.0,
-      "renewables_share": 27.4
-    },
-    {
-      "date": "2026-12-04T22:00Z",
-      "carbon_intensity_gco2_kwh": 205.0,
-      "gas_share": 48.1,
-      "wind_share": 26.9,
-      "solar_share": 0.0,
-      "renewables_share": 27.9
-    },
-    {
-      "date": "2026-12-04T22:30Z",
-      "carbon_intensity_gco2_kwh": 210.0,
-      "gas_share": 49.3,
-      "wind_share": 26.8,
-      "solar_share": 0.0,
-      "renewables_share": 27.7
-    },
-    {
-      "date": "2026-12-04T23:00Z",
-      "carbon_intensity_gco2_kwh": 208.0,
-      "gas_share": 49.3,
-      "wind_share": 27.0,
-      "solar_share": 0.0,
-      "renewables_share": 27.9
-    },
     {
       "date": "2026-12-04T23:30Z",
       "carbon_intensity_gco2_kwh": 212.0,
@@ -2335,7 +1935,7 @@
     },
     {
       "date": "2026-12-09T23:00Z",
-      "carbon_intensity_gco2_kwh": 76.0,
+      "carbon_intensity_gco2_kwh": 75.0,
       "gas_share": 9.6,
       "wind_share": 48.3,
       "solar_share": 0.0,
@@ -2351,7 +1951,7 @@
     },
     {
       "date": "2026-12-10T00:00Z",
-      "carbon_intensity_gco2_kwh": 70.0,
+      "carbon_intensity_gco2_kwh": 68.0,
       "gas_share": 8.9,
       "wind_share": 50.9,
       "solar_share": 0.0,
@@ -2359,7 +1959,7 @@
     },
     {
       "date": "2026-12-10T00:30Z",
-      "carbon_intensity_gco2_kwh": 62.0,
+      "carbon_intensity_gco2_kwh": 61.0,
       "gas_share": 8.0,
       "wind_share": 55.6,
       "solar_share": 0.0,
@@ -2375,7 +1975,7 @@
     },
     {
       "date": "2026-12-10T01:30Z",
-      "carbon_intensity_gco2_kwh": 60.0,
+      "carbon_intensity_gco2_kwh": 59.0,
       "gas_share": 7.8,
       "wind_share": 61.3,
       "solar_share": 0.0,
@@ -2383,7 +1983,7 @@
     },
     {
       "date": "2026-12-10T02:00Z",
-      "carbon_intensity_gco2_kwh": 57.0,
+      "carbon_intensity_gco2_kwh": 56.0,
       "gas_share": 7.3,
       "wind_share": 63.4,
       "solar_share": 0.0,
@@ -2391,7 +1991,7 @@
     },
     {
       "date": "2026-12-10T02:30Z",
-      "carbon_intensity_gco2_kwh": 53.0,
+      "carbon_intensity_gco2_kwh": 52.0,
       "gas_share": 7.0,
       "wind_share": 67.1,
       "solar_share": 0.0,
@@ -2399,7 +1999,7 @@
     },
     {
       "date": "2026-12-10T03:00Z",
-      "carbon_intensity_gco2_kwh": 49.0,
+      "carbon_intensity_gco2_kwh": 48.0,
       "gas_share": 6.7,
       "wind_share": 69.3,
       "solar_share": 0.0,
@@ -2407,7 +2007,7 @@
     },
     {
       "date": "2026-12-10T03:30Z",
-      "carbon_intensity_gco2_kwh": 45.0,
+      "carbon_intensity_gco2_kwh": 46.0,
       "gas_share": 7.7,
       "wind_share": 70.3,
       "solar_share": 0.0,
@@ -2423,7 +2023,7 @@
     },
     {
       "date": "2026-12-10T04:30Z",
-      "carbon_intensity_gco2_kwh": 52.0,
+      "carbon_intensity_gco2_kwh": 53.0,
       "gas_share": 7.6,
       "wind_share": 66.4,
       "solar_share": 0.0,
@@ -2431,7 +2031,7 @@
     },
     {
       "date": "2026-12-10T05:00Z",
-      "carbon_intensity_gco2_kwh": 56.0,
+      "carbon_intensity_gco2_kwh": 57.0,
       "gas_share": 9.2,
       "wind_share": 65.6,
       "solar_share": 0.0,
@@ -2439,7 +2039,7 @@
     },
     {
       "date": "2026-12-10T05:30Z",
-      "carbon_intensity_gco2_kwh": 74.0,
+      "carbon_intensity_gco2_kwh": 80.0,
       "gas_share": 13.0,
       "wind_share": 61.5,
       "solar_share": 0.0,
@@ -2447,7 +2047,7 @@
     },
     {
       "date": "2026-12-10T06:00Z",
-      "carbon_intensity_gco2_kwh": 96.0,
+      "carbon_intensity_gco2_kwh": 100.0,
       "gas_share": 18.0,
       "wind_share": 56.9,
       "solar_share": 0.0,
@@ -2455,7 +2055,7 @@
     },
     {
       "date": "2026-12-10T06:30Z",
-      "carbon_intensity_gco2_kwh": 114.0,
+      "carbon_intensity_gco2_kwh": 116.0,
       "gas_share": 23.5,
       "wind_share": 53.8,
       "solar_share": 0.0,
@@ -2463,7 +2063,7 @@
     },
     {
       "date": "2026-12-10T07:00Z",
-      "carbon_intensity_gco2_kwh": 123.0,
+      "carbon_intensity_gco2_kwh": 124.0,
       "gas_share": 25.3,
       "wind_share": 52.1,
       "solar_share": 0.0,
@@ -2471,7 +2071,7 @@
     },
     {
       "date": "2026-12-10T07:30Z",
-      "carbon_intensity_gco2_kwh": 119.0,
+      "carbon_intensity_gco2_kwh": 120.0,
       "gas_share": 25.5,
       "wind_share": 53.0,
       "solar_share": 0.0,
@@ -2479,7 +2079,7 @@
     },
     {
       "date": "2026-12-10T08:00Z",
-      "carbon_intensity_gco2_kwh": 119.0,
+      "carbon_intensity_gco2_kwh": 118.0,
       "gas_share": 25.5,
       "wind_share": 53.1,
       "solar_share": 0.3,
@@ -2495,7 +2095,7 @@
     },
     {
       "date": "2026-12-10T09:00Z",
-      "carbon_intensity_gco2_kwh": 109.0,
+      "carbon_intensity_gco2_kwh": 108.0,
       "gas_share": 23.8,
       "wind_share": 54.2,
       "solar_share": 1.1,
@@ -2559,7 +2159,7 @@
     },
     {
       "date": "2026-12-10T13:00Z",
-      "carbon_intensity_gco2_kwh": 100.0,
+      "carbon_intensity_gco2_kwh": 101.0,
       "gas_share": 19.7,
       "wind_share": 52.0,
       "solar_share": 3.9,
@@ -2575,7 +2175,7 @@
     },
     {
       "date": "2026-12-10T14:00Z",
-      "carbon_intensity_gco2_kwh": 103.0,
+      "carbon_intensity_gco2_kwh": 104.0,
       "gas_share": 20.3,
       "wind_share": 51.3,
       "solar_share": 2.4,
@@ -2583,7 +2183,7 @@
     },
     {
       "date": "2026-12-10T14:30Z",
-      "carbon_intensity_gco2_kwh": 107.0,
+      "carbon_intensity_gco2_kwh": 108.0,
       "gas_share": 20.9,
       "wind_share": 51.4,
       "solar_share": 1.4,
@@ -2591,7 +2191,7 @@
     },
     {
       "date": "2026-12-10T15:00Z",
-      "carbon_intensity_gco2_kwh": 114.0,
+      "carbon_intensity_gco2_kwh": 115.0,
       "gas_share": 22.0,
       "wind_share": 50.0,
       "solar_share": 0.8,
@@ -2599,7 +2199,7 @@
     },
     {
       "date": "2026-12-10T15:30Z",
-      "carbon_intensity_gco2_kwh": 116.0,
+      "carbon_intensity_gco2_kwh": 117.0,
       "gas_share": 22.0,
       "wind_share": 48.3,
       "solar_share": 0.5,
@@ -2607,7 +2207,7 @@
     },
     {
       "date": "2026-12-10T16:00Z",
-      "carbon_intensity_gco2_kwh": 124.0,
+      "carbon_intensity_gco2_kwh": 125.0,
       "gas_share": 22.3,
       "wind_share": 46.4,
       "solar_share": 0.0,
@@ -2623,7 +2223,7 @@
     },
     {
       "date": "2026-12-10T17:00Z",
-      "carbon_intensity_gco2_kwh": 123.0,
+      "carbon_intensity_gco2_kwh": 122.0,
       "gas_share": 21.9,
       "wind_share": 44.8,
       "solar_share": 0.0,
@@ -2639,7 +2239,7 @@
     },
     {
       "date": "2026-12-10T18:00Z",
-      "carbon_intensity_gco2_kwh": 122.0,
+      "carbon_intensity_gco2_kwh": 121.0,
       "gas_share": 22.2,
       "wind_share": 44.3,
       "solar_share": 0.0,
@@ -2655,7 +2255,7 @@
     },
     {
       "date": "2026-12-10T19:00Z",
-      "carbon_intensity_gco2_kwh": 119.0,
+      "carbon_intensity_gco2_kwh": 118.0,
       "gas_share": 20.9,
       "wind_share": 43.7,
       "solar_share": 0.0,
@@ -2663,7 +2263,7 @@
     },
     {
       "date": "2026-12-10T19:30Z",
-      "carbon_intensity_gco2_kwh": 118.0,
+      "carbon_intensity_gco2_kwh": 117.0,
       "gas_share": 20.4,
       "wind_share": 44.1,
       "solar_share": 0.0,
@@ -2679,7 +2279,7 @@
     },
     {
       "date": "2026-12-10T20:30Z",
-      "carbon_intensity_gco2_kwh": 117.0,
+      "carbon_intensity_gco2_kwh": 115.0,
       "gas_share": 20.3,
       "wind_share": 43.0,
       "solar_share": 0.0,
@@ -2695,7 +2295,7 @@
     },
     {
       "date": "2026-12-10T21:30Z",
-      "carbon_intensity_gco2_kwh": 105.0,
+      "carbon_intensity_gco2_kwh": 102.0,
       "gas_share": 17.6,
       "wind_share": 44.6,
       "solar_share": 0.0,
@@ -2703,7 +2303,7 @@
     },
     {
       "date": "2026-12-10T22:00Z",
-      "carbon_intensity_gco2_kwh": 94.0,
+      "carbon_intensity_gco2_kwh": 93.0,
       "gas_share": 15.2,
       "wind_share": 45.9,
       "solar_share": 0.0,
@@ -2711,21 +2311,421 @@
     },
     {
       "date": "2026-12-10T22:30Z",
-      "carbon_intensity_gco2_kwh": 89.0,
-      "gas_share": 13.5,
+      "carbon_intensity_gco2_kwh": 83.0,
+      "gas_share": 12.6,
+      "wind_share": 46.7,
+      "solar_share": 0.0,
+      "renewables_share": 47.9
+    },
+    {
+      "date": "2026-12-10T23:00Z",
+      "carbon_intensity_gco2_kwh": 83.0,
+      "gas_share": 11.8,
       "wind_share": 46.4,
       "solar_share": 0.0,
+      "renewables_share": 47.6
+    },
+    {
+      "date": "2026-12-10T23:30Z",
+      "carbon_intensity_gco2_kwh": 83.0,
+      "gas_share": 11.6,
+      "wind_share": 45.3,
+      "solar_share": 0.0,
+      "renewables_share": 46.5
+    },
+    {
+      "date": "2026-12-11T00:00Z",
+      "carbon_intensity_gco2_kwh": 85.0,
+      "gas_share": 11.7,
+      "wind_share": 44.6,
+      "solar_share": 0.0,
+      "renewables_share": 45.8
+    },
+    {
+      "date": "2026-12-11T00:30Z",
+      "carbon_intensity_gco2_kwh": 86.0,
+      "gas_share": 12.4,
+      "wind_share": 44.4,
+      "solar_share": 0.0,
+      "renewables_share": 45.6
+    },
+    {
+      "date": "2026-12-11T01:00Z",
+      "carbon_intensity_gco2_kwh": 87.0,
+      "gas_share": 12.8,
+      "wind_share": 44.3,
+      "solar_share": 0.0,
+      "renewables_share": 45.5
+    },
+    {
+      "date": "2026-12-11T01:30Z",
+      "carbon_intensity_gco2_kwh": 89.0,
+      "gas_share": 13.2,
+      "wind_share": 44.6,
+      "solar_share": 0.0,
+      "renewables_share": 45.8
+    },
+    {
+      "date": "2026-12-11T02:00Z",
+      "carbon_intensity_gco2_kwh": 89.0,
+      "gas_share": 12.9,
+      "wind_share": 44.6,
+      "solar_share": 0.0,
+      "renewables_share": 45.8
+    },
+    {
+      "date": "2026-12-11T02:30Z",
+      "carbon_intensity_gco2_kwh": 92.0,
+      "gas_share": 13.9,
+      "wind_share": 44.4,
+      "solar_share": 0.0,
+      "renewables_share": 45.5
+    },
+    {
+      "date": "2026-12-11T03:00Z",
+      "carbon_intensity_gco2_kwh": 91.0,
+      "gas_share": 13.2,
+      "wind_share": 44.4,
+      "solar_share": 0.0,
+      "renewables_share": 45.6
+    },
+    {
+      "date": "2026-12-11T03:30Z",
+      "carbon_intensity_gco2_kwh": 95.0,
+      "gas_share": 14.3,
+      "wind_share": 44.7,
+      "solar_share": 0.0,
+      "renewables_share": 45.8
+    },
+    {
+      "date": "2026-12-11T04:00Z",
+      "carbon_intensity_gco2_kwh": 102.0,
+      "gas_share": 16.4,
+      "wind_share": 44.2,
+      "solar_share": 0.0,
+      "renewables_share": 45.3
+    },
+    {
+      "date": "2026-12-11T04:30Z",
+      "carbon_intensity_gco2_kwh": 119.0,
+      "gas_share": 22.1,
+      "wind_share": 46.1,
+      "solar_share": 0.0,
       "renewables_share": 47.7
+    },
+    {
+      "date": "2026-12-11T05:00Z",
+      "carbon_intensity_gco2_kwh": 140.0,
+      "gas_share": 28.2,
+      "wind_share": 42.8,
+      "solar_share": 0.0,
+      "renewables_share": 44.1
+    },
+    {
+      "date": "2026-12-11T05:30Z",
+      "carbon_intensity_gco2_kwh": 161.0,
+      "gas_share": 34.3,
+      "wind_share": 39.3,
+      "solar_share": 0.0,
+      "renewables_share": 40.7
+    },
+    {
+      "date": "2026-12-11T06:00Z",
+      "carbon_intensity_gco2_kwh": 177.0,
+      "gas_share": 38.8,
+      "wind_share": 36.3,
+      "solar_share": 0.0,
+      "renewables_share": 37.9
+    },
+    {
+      "date": "2026-12-11T06:30Z",
+      "carbon_intensity_gco2_kwh": 186.0,
+      "gas_share": 40.6,
+      "wind_share": 33.0,
+      "solar_share": 0.0,
+      "renewables_share": 35.6
+    },
+    {
+      "date": "2026-12-11T07:00Z",
+      "carbon_intensity_gco2_kwh": 193.0,
+      "gas_share": 41.0,
+      "wind_share": 31.2,
+      "solar_share": 0.0,
+      "renewables_share": 33.8
+    },
+    {
+      "date": "2026-12-11T07:30Z",
+      "carbon_intensity_gco2_kwh": 190.0,
+      "gas_share": 41.7,
+      "wind_share": 30.9,
+      "solar_share": 0.0,
+      "renewables_share": 32.6
+    },
+    {
+      "date": "2026-12-11T08:00Z",
+      "carbon_intensity_gco2_kwh": 190.0,
+      "gas_share": 40.6,
+      "wind_share": 30.3,
+      "solar_share": 0.4,
+      "renewables_share": 32.2
+    },
+    {
+      "date": "2026-12-11T08:30Z",
+      "carbon_intensity_gco2_kwh": 183.0,
+      "gas_share": 39.1,
+      "wind_share": 28.7,
+      "solar_share": 0.8,
+      "renewables_share": 31.6
+    },
+    {
+      "date": "2026-12-11T09:00Z",
+      "carbon_intensity_gco2_kwh": 181.0,
+      "gas_share": 38.7,
+      "wind_share": 28.1,
+      "solar_share": 1.7,
+      "renewables_share": 32.3
+    },
+    {
+      "date": "2026-12-11T09:30Z",
+      "carbon_intensity_gco2_kwh": 180.0,
+      "gas_share": 38.9,
+      "wind_share": 27.4,
+      "solar_share": 3.2,
+      "renewables_share": 33.3
+    },
+    {
+      "date": "2026-12-11T10:00Z",
+      "carbon_intensity_gco2_kwh": 176.0,
+      "gas_share": 37.6,
+      "wind_share": 26.7,
+      "solar_share": 4.7,
+      "renewables_share": 34.5
+    },
+    {
+      "date": "2026-12-11T10:30Z",
+      "carbon_intensity_gco2_kwh": 174.0,
+      "gas_share": 36.3,
+      "wind_share": 25.8,
+      "solar_share": 6.2,
+      "renewables_share": 35.1
+    },
+    {
+      "date": "2026-12-11T11:00Z",
+      "carbon_intensity_gco2_kwh": 170.0,
+      "gas_share": 35.8,
+      "wind_share": 25.9,
+      "solar_share": 7.5,
+      "renewables_share": 36.2
+    },
+    {
+      "date": "2026-12-11T11:30Z",
+      "carbon_intensity_gco2_kwh": 170.0,
+      "gas_share": 35.4,
+      "wind_share": 26.2,
+      "solar_share": 7.8,
+      "renewables_share": 35.8
+    },
+    {
+      "date": "2026-12-11T12:00Z",
+      "carbon_intensity_gco2_kwh": 168.0,
+      "gas_share": 35.2,
+      "wind_share": 26.7,
+      "solar_share": 8.1,
+      "renewables_share": 36.2
+    },
+    {
+      "date": "2026-12-11T12:30Z",
+      "carbon_intensity_gco2_kwh": 170.0,
+      "gas_share": 35.4,
+      "wind_share": 25.6,
+      "solar_share": 8.1,
+      "renewables_share": 35.2
+    },
+    {
+      "date": "2026-12-11T13:00Z",
+      "carbon_intensity_gco2_kwh": 172.0,
+      "gas_share": 36.4,
+      "wind_share": 25.7,
+      "solar_share": 7.4,
+      "renewables_share": 34.5
+    },
+    {
+      "date": "2026-12-11T13:30Z",
+      "carbon_intensity_gco2_kwh": 183.0,
+      "gas_share": 39.6,
+      "wind_share": 25.5,
+      "solar_share": 5.9,
+      "renewables_share": 33.0
+    },
+    {
+      "date": "2026-12-11T14:00Z",
+      "carbon_intensity_gco2_kwh": 189.0,
+      "gas_share": 41.3,
+      "wind_share": 25.1,
+      "solar_share": 4.5,
+      "renewables_share": 31.2
+    },
+    {
+      "date": "2026-12-11T14:30Z",
+      "carbon_intensity_gco2_kwh": 189.0,
+      "gas_share": 40.9,
+      "wind_share": 24.5,
+      "solar_share": 2.4,
+      "renewables_share": 28.8
+    },
+    {
+      "date": "2026-12-11T15:00Z",
+      "carbon_intensity_gco2_kwh": 195.0,
+      "gas_share": 41.7,
+      "wind_share": 23.2,
+      "solar_share": 1.1,
+      "renewables_share": 27.0
+    },
+    {
+      "date": "2026-12-11T15:30Z",
+      "carbon_intensity_gco2_kwh": 194.0,
+      "gas_share": 41.2,
+      "wind_share": 21.6,
+      "solar_share": 0.6,
+      "renewables_share": 26.8
+    },
+    {
+      "date": "2026-12-11T16:00Z",
+      "carbon_intensity_gco2_kwh": 197.0,
+      "gas_share": 41.2,
+      "wind_share": 20.8,
+      "solar_share": 0.0,
+      "renewables_share": 25.9
+    },
+    {
+      "date": "2026-12-11T16:30Z",
+      "carbon_intensity_gco2_kwh": 200.0,
+      "gas_share": 40.4,
+      "wind_share": 20.1,
+      "solar_share": 0.0,
+      "renewables_share": 25.4
+    },
+    {
+      "date": "2026-12-11T17:00Z",
+      "carbon_intensity_gco2_kwh": 200.0,
+      "gas_share": 40.4,
+      "wind_share": 19.4,
+      "solar_share": 0.0,
+      "renewables_share": 25.2
+    },
+    {
+      "date": "2026-12-11T17:30Z",
+      "carbon_intensity_gco2_kwh": 201.0,
+      "gas_share": 40.3,
+      "wind_share": 18.6,
+      "solar_share": 0.0,
+      "renewables_share": 24.6
+    },
+    {
+      "date": "2026-12-11T18:00Z",
+      "carbon_intensity_gco2_kwh": 203.0,
+      "gas_share": 41.5,
+      "wind_share": 17.5,
+      "solar_share": 0.0,
+      "renewables_share": 23.8
+    },
+    {
+      "date": "2026-12-11T18:30Z",
+      "carbon_intensity_gco2_kwh": 203.0,
+      "gas_share": 41.5,
+      "wind_share": 15.6,
+      "solar_share": 0.0,
+      "renewables_share": 21.5
+    },
+    {
+      "date": "2026-12-11T19:00Z",
+      "carbon_intensity_gco2_kwh": 206.0,
+      "gas_share": 43.3,
+      "wind_share": 14.2,
+      "solar_share": 0.0,
+      "renewables_share": 19.9
+    },
+    {
+      "date": "2026-12-11T19:30Z",
+      "carbon_intensity_gco2_kwh": 216.0,
+      "gas_share": 45.3,
+      "wind_share": 12.6,
+      "solar_share": 0.0,
+      "renewables_share": 16.4
+    },
+    {
+      "date": "2026-12-11T20:00Z",
+      "carbon_intensity_gco2_kwh": 218.0,
+      "gas_share": 46.7,
+      "wind_share": 11.5,
+      "solar_share": 0.0,
+      "renewables_share": 15.4
+    },
+    {
+      "date": "2026-12-11T20:30Z",
+      "carbon_intensity_gco2_kwh": 219.0,
+      "gas_share": 46.6,
+      "wind_share": 10.9,
+      "solar_share": 0.0,
+      "renewables_share": 14.9
+    },
+    {
+      "date": "2026-12-11T21:00Z",
+      "carbon_intensity_gco2_kwh": 220.0,
+      "gas_share": 47.5,
+      "wind_share": 10.7,
+      "solar_share": 0.0,
+      "renewables_share": 14.8
+    },
+    {
+      "date": "2026-12-11T21:30Z",
+      "carbon_intensity_gco2_kwh": 225.0,
+      "gas_share": 49.1,
+      "wind_share": 10.9,
+      "solar_share": 0.0,
+      "renewables_share": 15.1
+    },
+    {
+      "date": "2026-12-11T22:00Z",
+      "carbon_intensity_gco2_kwh": 224.0,
+      "gas_share": 48.8,
+      "wind_share": 11.6,
+      "solar_share": 0.0,
+      "renewables_share": 14.6
+    },
+    {
+      "date": "2026-12-11T22:30Z",
+      "carbon_intensity_gco2_kwh": 222.0,
+      "gas_share": 47.5,
+      "wind_share": 12.1,
+      "solar_share": 0.0,
+      "renewables_share": 14.7
+    },
+    {
+      "date": "2026-12-11T23:00Z",
+      "carbon_intensity_gco2_kwh": 219.0,
+      "gas_share": 46.5,
+      "wind_share": 12.5,
+      "solar_share": 0.0,
+      "renewables_share": 15.3
+    },
+    {
+      "date": "2026-12-11T23:30Z",
+      "carbon_intensity_gco2_kwh": 227.0,
+      "gas_share": 49.9,
+      "wind_share": 12.7,
+      "solar_share": 0.0,
+      "renewables_share": 12.7
     }
   ],
   "latest_generation_mix": {
-    "Gas": 13.5,
-    "Wind": 46.4,
+    "Gas": 49.9,
+    "Wind": 12.7,
     "Solar": 0.0,
-    "Nuclear": 12.8,
-    "Biomass": 8.8,
-    "Hydro": 1.3,
-    "Imports": 16.4,
-    "Other": 0.8
+    "Nuclear": 13.6,
+    "Biomass": 9.3,
+    "Hydro": 0.0,
+    "Imports": 14.4,
+    "Other": 0.0
   }
 }
