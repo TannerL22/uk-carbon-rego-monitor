@@ -1,25 +1,14 @@
 {
   "sources_registered": 10,
-  "warning_count": 1,
+  "warning_count": 0,
   "stale_source_count": 0,
   "manual_sources_requiring_notes": 0,
-  "failed_fetch_count": 1,
+  "failed_fetch_count": 0,
   "severity_counts": {
-    "High": 1,
+    "High": 0,
     "Medium": 0,
     "Low": 0
   },
-  "issues": [
-    {
-      "issue_id": "SRC-EX-001",
-      "source_id": "SRC-011",
-      "dataset_name": "ECB EUR/GBP reference rates",
-      "control_id": "SC-010",
-      "severity": "High",
-      "field": "fetch",
-      "issue": "Public-source fetch failed during the latest build; the previous extract was retained. EcbFetchError: ECB data API request failed for https://data-api.ecb.europa.eu/service/data/EXR/M.GBP.EUR.SP00.A?format=csvdata&startPeriod=2023-01: The read operation timed out",
-      "suggested_action": "Check the GitHub Actions refresh log and fix the fetch script before relying on this source's freshness."
-    }
-  ],
-  "summary_signal": "1 source-register warnings"
+  "issues": [],
+  "summary_signal": "0 source-register warnings"
 }
