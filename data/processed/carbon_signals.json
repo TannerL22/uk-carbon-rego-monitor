@@ -1,9 +1,9 @@
 {
   "price_basis": "monthly",
   "latest_price_month": "2026-11",
-  "sample_period_start": "2024-12",
+  "sample_period_start": "2025-01",
   "sample_period_end": "2026-11",
-  "sample_period_label": "Carbon market comparison period: 2024-12 to 2026-11 (monthly averages)",
+  "sample_period_label": "Carbon market comparison period: 2025-01 to 2026-11 (monthly averages)",
   "latest_uka_price_gbp": 63.52,
   "latest_eua_price_eur": 86.41,
   "latest_eua_price_gbp": 72.18,
@@ -41,7 +41,7 @@
     "next_trigger_price_gbp": 143.9,
     "monitoring_window_months": 6,
     "source_url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets/cost-containment-mechanism-ccm-trigger-prices-and-average-monthly-prices-full-table",
-    "downloaded_at": "2026-12-31T15:00Z",
+    "downloaded_at": "2027-01-01T15:30Z",
     "published_at": "2026-12-10",
     "note": "Official GOV.UK UK ETS CCM monthly average futures price. latest_month is the calendar month the average covers (the CCM row for the following assessment month); not an auction clearing price and not a live trading feed.",
     "series": [
@@ -194,16 +194,6 @@
   "limitation": "Carbon market data uses official public monthly averages and auction results rather than licensed live UKA/EUA price feeds; the futures-average and auction-average legs are not identical instruments.",
   "series": [
     {
-      "date": "2024-12",
-      "uka_price_gbp": 35.84,
-      "eua_price_eur": 67.28,
-      "eua_price_gbp": 55.71,
-      "spread_gbp": -19.87,
-      "eua_auction_count": 11,
-      "eur_gbp": 0.828,
-      "trailing_average_spread_gbp": -15.36
-    },
-    {
       "date": "2025-01",
       "uka_price_gbp": 35.84,
       "eua_price_eur": 75.86,
@@ -211,7 +201,7 @@
       "spread_gbp": -27.81,
       "eua_auction_count": 17,
       "eur_gbp": 0.8391,
-      "trailing_average_spread_gbp": -16.89
+      "trailing_average_spread_gbp": null
     },
     {
       "date": "2025-02",
@@ -221,7 +211,7 @@
       "spread_gbp": -18.68,
       "eua_auction_count": 18,
       "eur_gbp": 0.8307,
-      "trailing_average_spread_gbp": -19.09
+      "trailing_average_spread_gbp": null
     },
     {
       "date": "2025-03",
@@ -231,7 +221,7 @@
       "spread_gbp": -14.24,
       "eua_auction_count": 19,
       "eur_gbp": 0.837,
-      "trailing_average_spread_gbp": -18.92
+      "trailing_average_spread_gbp": null
     },
     {
       "date": "2025-04",
@@ -241,7 +231,7 @@
       "spread_gbp": -8.96,
       "eua_auction_count": 18,
       "eur_gbp": 0.8538,
-      "trailing_average_spread_gbp": -18.92
+      "trailing_average_spread_gbp": -20.24
     },
     {
       "date": "2025-05",
@@ -251,7 +241,7 @@
       "spread_gbp": -8.02,
       "eua_auction_count": 15,
       "eur_gbp": 0.8435,
-      "trailing_average_spread_gbp": -17.97
+      "trailing_average_spread_gbp": -17.42
     },
     {
       "date": "2025-06",
@@ -261,7 +251,7 @@
       "spread_gbp": -10.14,
       "eua_auction_count": 18,
       "eur_gbp": 0.8498,
-      "trailing_average_spread_gbp": -16.26
+      "trailing_average_spread_gbp": -15.54
     },
     {
       "date": "2025-07",
